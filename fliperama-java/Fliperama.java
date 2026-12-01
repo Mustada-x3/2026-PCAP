@@ -108,6 +108,10 @@ public class Fliperama {
 
         titulo("NOVO JOGADOR");
         novo.apelido = lerTexto("Apelido");
+        if (buscar(jogadores, novo.apelido) != -1) {
+            System.out.println("Apelido já cadastrado! Tente, outro apelido");
+            return;
+        }
         novo.partidas = 0;
         jogadores.add(novo);
         System.out.println("Jogador" + novo.apelido + "cadastrado");
